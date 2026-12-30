@@ -1,0 +1,599 @@
+[
+ {
+  "id": "sample-0",
+  "title": "Cover letter",
+  "create_time": 1764576000,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764576000,
+     "content": {
+      "parts": [
+       "write a cover letter for a junior data analyst job in Lviv"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764576060,
+     "content": {
+      "parts": [
+       "too formal, make it shorter"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764576120,
+     "content": {
+      "parts": [
+       "are you sure this company has an office there?"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-1",
+  "title": "Trip to Krakow",
+  "create_time": 1764662400,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764662400,
+     "content": {
+      "parts": [
+       "plan 3 days in Krakow for two, 200 euro"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764662460,
+     "content": {
+      "parts": [
+       "which one is better, the salt mine or the zoo?"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764662520,
+     "content": {
+      "parts": [
+       "are you sure the museum is open on Monday"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-2",
+  "title": "Excel",
+  "create_time": 1764748800,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764748800,
+     "content": {
+      "parts": [
+       "formula to sum only the rows where column B says paid"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764748860,
+     "content": {
+      "parts": [
+       "i dont understand what this does"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764748920,
+     "content": {
+      "parts": [
+       "explain it simply"
+      ]
+     }
+    }
+   },
+   "m3": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764748980,
+     "content": {
+      "parts": [
+       "double check it with an empty row"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-3",
+  "title": "Instagram post",
+  "create_time": 1764835200,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764835200,
+     "content": {
+      "parts": [
+       "write a post about my ceramics workshop"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764835260,
+     "content": {
+      "parts": [
+       "sounds like AI"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764835320,
+     "content": {
+      "parts": [
+       "no emojis please"
+      ]
+     }
+    }
+   },
+   "m3": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764835380,
+     "content": {
+      "parts": [
+       "shorter"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-4",
+  "title": "Washing machine",
+  "create_time": 1764921600,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764921600,
+     "content": {
+      "parts": [
+       "washing machine shows E20, what do i do"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764921660,
+     "content": {
+      "parts": [
+       "in simple words please"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1764921720,
+     "content": {
+      "parts": [
+       "should i call a repairman or buy a new one?"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-5",
+  "title": "Ceramics site",
+  "create_time": 1765008000,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765008000,
+     "content": {
+      "parts": [
+       "make a landing page for my workshop"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765008060,
+     "content": {
+      "parts": [
+       "why did you change the photo"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765008120,
+     "content": {
+      "parts": [
+       "put it back"
+      ]
+     }
+    }
+   },
+   "m3": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765008180,
+     "content": {
+      "parts": [
+       "don't touch the header"
+      ]
+     }
+    }
+   },
+   "m4": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765008240,
+     "content": {
+      "parts": [
+       "what's left?"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-6",
+  "title": "Ceramics site 2",
+  "create_time": 1765094400,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765094400,
+     "content": {
+      "parts": [
+       "continue where we stopped with the site"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765094460,
+     "content": {
+      "parts": [
+       "as i said, the header stays"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765094520,
+     "content": {
+      "parts": [
+       "status?"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-7",
+  "title": "Newsletter",
+  "create_time": 1765180800,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765180800,
+     "content": {
+      "parts": [
+       "write an email to my clients about the december sale"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765180860,
+     "content": {
+      "parts": [
+       "sounds too formal and generic"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765180920,
+     "content": {
+      "parts": [
+       "make it shorter"
+      ]
+     }
+    }
+   },
+   "m3": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765180980,
+     "content": {
+      "parts": [
+       "from now on always write prices in hryvnias"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-8",
+  "title": "English",
+  "create_time": 1765267200,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765267200,
+     "content": {
+      "parts": [
+       "fix the grammar in this text"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765267260,
+     "content": {
+      "parts": [
+       "i just told you to keep my words"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765267320,
+     "content": {
+      "parts": [
+       "not my style"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-9",
+  "title": "Loan",
+  "create_time": 1765353600,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765353600,
+     "content": {
+      "parts": [
+       "is it better to pay the loan early or save"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765353660,
+     "content": {
+      "parts": [
+       "should i do it this month"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765353720,
+     "content": {
+      "parts": [
+       "are you sure about the fee?"
+      ]
+     }
+    }
+   },
+   "m3": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765353780,
+     "content": {
+      "parts": [
+       "explain it in plain english"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "sample-10",
+  "title": "Workshop prices",
+  "create_time": 1765440000,
+  "mapping": {
+   "m0": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765440000,
+     "content": {
+      "parts": [
+       "how much should i charge for a 2 hour class"
+      ]
+     }
+    }
+   },
+   "m1": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765440060,
+     "content": {
+      "parts": [
+       "what would you recommend"
+      ]
+     }
+    }
+   },
+   "m2": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765440120,
+     "content": {
+      "parts": [
+       "i already told you the equipment costs 9000"
+      ]
+     }
+    }
+   },
+   "m3": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "create_time": 1765440180,
+     "content": {
+      "parts": [
+       "double-check the sum"
+      ]
+     }
+    }
+   }
+  }
+ }
+]

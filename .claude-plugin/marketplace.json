@@ -1,0 +1,5 @@
+{
+  "name": "say-it-once",
+  "owner": {"name": "kartsan03"},
+  "plugins": [{"name": "say-it-once", "source": "./", "description": "Stop repeating yourself to AI: four small skills and a read-only Solana token check."}]
+}

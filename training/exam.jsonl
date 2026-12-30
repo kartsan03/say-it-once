@@ -1,0 +1,60 @@
+{"rows": [{"amount": 640, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 1}
+{"rows": [{"amount": 85, "currency": "UAH", "days_ago": 0, "type": "spent"}, {"amount": 70, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 2}
+{"rows": [{"amount": 1200, "currency": "UAH", "days_ago": 1, "type": "spent"}], "id": 3}
+{"rows": [{"amount": 500, "currency": "UAH", "days_ago": 0, "type": "got"}], "id": 4}
+{"rows": [{"amount": 349, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 5}
+{"rows": [{"amount": 14000, "currency": "UAH", "days_ago": 0, "type": "spent"}, {"amount": 2300, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 6}
+{"rows": [{"amount": 200, "currency": "UAH", "days_ago": 2, "type": "spent"}], "id": 7}
+{"rows": [{"amount": 42000, "currency": "UAH", "days_ago": 0, "type": "got"}], "id": 8}
+{"rows": [{"amount": 7.99, "currency": "EUR", "days_ago": 0, "type": "spent"}], "id": 9}
+{"rows": [{"amount": 3000, "currency": "UAH", "days_ago": 1, "type": "spent"}], "id": 10}
+{"rows": [{"amount": 899, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 11}
+{"rows": [{"amount": 100, "currency": "USD", "days_ago": 0, "type": "spent"}, {"amount": 4150, "currency": "UAH", "days_ago": 0, "type": "got"}], "id": 12}
+{"rows": [{"amount": 0.5, "currency": "SOL", "days_ago": 7, "type": "spent"}], "id": 13}
+{"rows": [{"amount": 300, "currency": "UAH", "days_ago": 0, "type": "got"}], "id": 14}
+{"rows": [{"amount": 30, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 15}
+{"rows": [{"amount": 450, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 16}
+{"rows": [{"amount": 680, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 17}
+{"rows": [{"amount": 95, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 18}
+{"rows": [{"amount": 2000, "currency": "UAH", "days_ago": 0, "type": "got"}, {"amount": 50, "currency": "EUR", "days_ago": 0, "type": "got"}], "id": 19}
+{"rows": [{"amount": 160, "currency": "UAH", "days_ago": 1, "type": "spent"}, {"amount": 45, "currency": "UAH", "days_ago": 1, "type": "spent"}], "id": 20}
+{"rows": [{"amount": 500, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 21}
+{"rows": [{"amount": 750, "currency": "UAH", "days_ago": 0, "type": "spent"}, {"amount": 100, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 22}
+{"rows": [{"amount": 78.5, "currency": "UAH", "days_ago": 3, "type": "spent"}], "id": 23}
+{"rows": [{"amount": 34, "currency": "UAH", "days_ago": 0, "type": "got"}], "id": 24}
+{"rows": [{"amount": 180, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 25}
+{"rows": [{"amount": 120, "currency": "USDC", "days_ago": 0, "type": "got"}], "id": 26}
+{"rows": [{"amount": 350, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 27}
+{"rows": [], "id": 28}
+{"rows": [{"amount": 210, "currency": "UAH", "days_ago": 1, "type": "spent"}, {"amount": 390, "currency": "UAH", "days_ago": 1, "type": "spent"}], "id": 29}
+{"rows": [{"amount": 1500, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 30}
+{"rows": [{"amount": 2700, "currency": "UAH", "days_ago": 0, "type": "got"}], "id": 31}
+{"rows": [{"amount": 40, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 32}
+{"rows": [{"amount": 1000, "currency": "UAH", "days_ago": 2, "type": "spent"}], "id": 33}
+{"rows": [{"amount": 119.9, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 34}
+{"rows": [{"amount": 60, "currency": "EUR", "days_ago": 0, "type": "got"}], "id": 35}
+{"rows": [{"amount": 6, "currency": "USD", "days_ago": 0, "type": "spent"}], "id": 36}
+{"rows": [{"amount": 16, "currency": "UAH", "days_ago": 0, "type": "spent"}, {"amount": 16, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 37}
+{"rows": [{"amount": 2000, "currency": "UAH", "days_ago": 7, "type": "got"}], "id": 38}
+{"rows": [{"amount": 1100, "currency": "UAH", "days_ago": 0, "type": "spent"}, {"amount": 240, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 39}
+{"rows": [{"amount": 1.5, "currency": "USDC", "days_ago": 0, "type": "spent"}], "id": 40}
+{"rows": [{"amount": 58, "currency": "PLN", "days_ago": 0, "type": "spent"}], "id": 41}
+{"rows": [{"amount": 90, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 42}
+{"rows": [{"amount": 18, "currency": "EUR", "days_ago": 0, "type": "spent"}], "id": 43}
+{"rows": [{"amount": 650, "currency": "EUR", "days_ago": 1, "type": "spent"}], "id": 44}
+{"rows": [{"amount": 1250, "currency": "USD", "days_ago": 0, "type": "got"}], "id": 45}
+{"rows": [{"amount": 34.99, "currency": "EUR", "days_ago": 0, "type": "spent"}], "id": 46}
+{"rows": [{"amount": 40, "currency": "EUR", "days_ago": 0, "type": "spent"}, {"amount": 12, "currency": "EUR", "days_ago": 0, "type": "spent"}], "id": 47}
+{"rows": [{"amount": 20, "currency": "EUR", "days_ago": 0, "type": "got"}], "id": 48}
+{"rows": [{"amount": 4.4, "currency": "PLN", "days_ago": 0, "type": "spent"}], "id": 49}
+{"rows": [{"amount": 2, "currency": "SOL", "days_ago": 2, "type": "spent"}], "id": 50}
+{"rows": [{"amount": 2.6, "currency": "EUR", "days_ago": 0, "type": "spent"}, {"amount": 15, "currency": "EUR", "days_ago": 0, "type": "spent"}, {"amount": 3, "currency": "EUR", "days_ago": 0, "type": "spent"}], "id": 51}
+{"rows": [{"amount": 1300, "currency": "EUR", "days_ago": 0, "type": "got"}], "id": 52}
+{"rows": [{"amount": 14, "currency": "USD", "days_ago": 1, "type": "spent"}], "id": 53}
+{"rows": [{"amount": 15, "currency": "EUR", "days_ago": 0, "type": "spent"}], "id": 54}
+{"rows": [], "id": 55}
+{"rows": [{"amount": 2, "currency": "EUR", "days_ago": 0, "type": "spent"}, {"amount": 7, "currency": "EUR", "days_ago": 0, "type": "spent"}], "id": 56}
+{"rows": [{"amount": 200, "currency": "USD", "days_ago": 0, "type": "spent"}], "id": 57}
+{"rows": [{"amount": 412, "currency": "UAH", "days_ago": 1, "type": "spent"}, {"amount": 95, "currency": "UAH", "days_ago": 0, "type": "spent"}], "id": 58}
+{"rows": [{"amount": 3.2, "currency": "EUR", "days_ago": 0, "type": "got"}], "id": 59}
+{"rows": [{"amount": 5200, "currency": "UAH", "days_ago": 3, "type": "spent"}], "id": 60}

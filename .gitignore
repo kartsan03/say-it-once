@@ -1,0 +1,7 @@
+__pycache__/
+train.jsonl
+money-notes/
+mine.jsonl
+
+training/run-*/
+demo-haiku.jsonl

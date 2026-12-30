@@ -1,0 +1,60 @@
+{"answer": "[{\"amount\": 640, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 1}
+{"answer": "[{\"amount\": 85, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 70, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 2}
+{"answer": "[{\"amount\": 1200, \"currency\": \"UAH\", \"days_ago\": 1, \"type\": \"spent\"}]", "id": 3}
+{"answer": "[{\"amount\": 500, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 4}
+{"answer": "[{\"amount\": 349, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 5}
+{"answer": "[{\"amount\": 14000, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 2300, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 6}
+{"answer": "[{\"amount\": 200, \"currency\": \"UAH\", \"days_ago\": 2, \"type\": \"spent\"}]", "id": 7}
+{"answer": "[{\"amount\": 42000, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 8}
+{"answer": "[{\"amount\": 7.99, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 9}
+{"answer": "[{\"amount\": 3000, \"currency\": \"UAH\", \"days_ago\": 1, \"type\": \"spent\"}, {\"amount\": 0, \"currency\": \"UAH\", \"days_ago\": 1, \"type\": \"spent\"}]", "id": 10}
+{"answer": "[{\"amount\": 899, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 1500, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 11}
+{"answer": "[{\"amount\": 100, \"currency\": \"USD\", \"days_ago\": 0, \"type\": \"got\"}, {\"amount\": 4150, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 12}
+{"answer": "[{\"amount\": 0.5, \"currency\": \"SOL\", \"days_ago\": 7, \"type\": \"spent\"}]", "id": 13}
+{"answer": "[{\"amount\": 300, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 14}
+{"answer": "[{\"amount\": 30, \"currency\": \"UAH\", \"days_ago\": 2, \"type\": \"spent\"}]", "id": 15}
+{"answer": "[{\"amount\": 450, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 16}
+{"answer": "[{\"amount\": 680, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 680, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 17}
+{"answer": "[{\"amount\": 95, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 95, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 18}
+{"answer": "[{\"amount\": 2000, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 50, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 19}
+{"answer": "[{\"amount\": 160, \"currency\": \"UAH\", \"days_ago\": 1, \"type\": \"spent\"}, {\"amount\": 45, \"currency\": \"UAH\", \"days_ago\": 1, \"type\": \"spent\"}]", "id": 20}
+{"answer": "[{\"amount\": 1500, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 21}
+{"answer": "[{\"amount\": 750, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 100, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 22}
+{"answer": "[{\"amount\": 78.5, \"currency\": \"UAH\", \"days_ago\": 3, \"type\": \"spent\"}]", "id": 23}
+{"answer": "[{\"amount\": 34, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 24}
+{"answer": "[{\"amount\": 60, \"currency\": \"UAH\", \"days_ago\": 3, \"type\": \"spent\"}]", "id": 25}
+{"answer": "[{\"amount\": 120, \"currency\": \"USDC\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 26}
+{"answer": "[{\"amount\": 350, \"currency\": \"UAH\", \"days_ago\": 3, \"type\": \"spent\"}]", "id": 27}
+{"answer": "[{\"amount\": 0, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 28}
+{"answer": "[{\"amount\": 210, \"currency\": \"UAH\", \"days_ago\": 1, \"type\": \"spent\"}, {\"amount\": 390, \"currency\": \"UAH\", \"days_ago\": 1, \"type\": \"spent\"}]", "id": 29}
+{"answer": "[{\"amount\": 1500, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 30}
+{"answer": "[{\"amount\": 2700, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 31}
+{"answer": "[{\"amount\": 5, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 8, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 32}
+{"answer": "[{\"amount\": 100, \"currency\": \"UAH\", \"days_ago\": 2, \"type\": \"spent\"}, {\"amount\": 100, \"currency\": \"UAH\", \"days_ago\": 2, \"type\": \"spent\"}]", "id": 33}
+{"answer": "[{\"amount\": 119.9, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 34}
+{"answer": "[{\"amount\": 60, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 35}
+{"answer": "[{\"amount\": 6, \"currency\": \"USD\", \"days_ago\": 3, \"type\": \"spent\"}]", "id": 36}
+{"answer": "[{\"amount\": 16, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 16, \"currency\": \"UAH\", \"days_ago\": 1, \"type\": \"spent\"}]", "id": 37}
+{"answer": "[{\"amount\": 2000, \"currency\": \"UAH\", \"days_ago\": 7, \"type\": \"got\"}]", "id": 38}
+{"answer": "[{\"amount\": 1100, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 240, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 39}
+{"answer": "[{\"amount\": 1.5, \"currency\": \"USDC\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 40}
+{"answer": "[{\"amount\": 58, \"currency\": \"PLN\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 41}
+{"answer": "[{\"amount\": 4000, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 90, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 42}
+{"answer": "[{\"amount\": 18, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 43}
+{"answer": "[{\"amount\": 650, \"currency\": \"EUR\", \"days_ago\": 1, \"type\": \"got\"}]", "id": 44}
+{"answer": "[{\"amount\": 1250, \"currency\": \"USD\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 45}
+{"answer": "[{\"amount\": 34.99, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 46}
+{"answer": "[{\"amount\": 40, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 12, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 47}
+{"answer": "[{\"amount\": 20, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 48}
+{"answer": "[{\"amount\": 4.4, \"currency\": \"PLN\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 49}
+{"answer": "[{\"amount\": 2, \"currency\": \"SOL\", \"days_ago\": 2, \"type\": \"got\"}]", "id": 50}
+{"answer": "[{\"amount\": 2.6, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 15, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 3, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 51}
+{"answer": "[{\"amount\": 1300, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 52}
+{"answer": "[{\"amount\": 14, \"currency\": \"USD\", \"days_ago\": 1, \"type\": \"spent\"}]", "id": 53}
+{"answer": "[{\"amount\": 5, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 54}
+{"answer": "[{\"amount\": 0, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 55}
+{"answer": "[{\"amount\": 2, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}, {\"amount\": 7, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 56}
+{"answer": "[{\"amount\": 200, \"currency\": \"USD\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 57}
+{"answer": "[{\"amount\": 412, \"currency\": \"UAH\", \"days_ago\": 1, \"type\": \"spent\"}, {\"amount\": 95, \"currency\": \"UAH\", \"days_ago\": 0, \"type\": \"spent\"}]", "id": 58}
+{"answer": "[{\"amount\": 3.2, \"currency\": \"EUR\", \"days_ago\": 0, \"type\": \"got\"}]", "id": 59}
+{"answer": "[{\"amount\": 5200, \"currency\": \"UAH\", \"days_ago\": 3, \"type\": \"spent\"}]", "id": 60}

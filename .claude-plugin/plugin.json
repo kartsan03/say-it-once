@@ -1,0 +1,8 @@
+{
+  "name": "say-it-once",
+  "version": "1.0.0",
+  "description": "Four small skills and one read-only Solana tool: stop repeating yourself to AI, hand work over between chats, get a second look, use free sources first.",
+  "author": {"name": "kartsan03"},
+  "license": "MIT",
+  "mcpServers": {"token-check": {"command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/token_check.py"]}}
+}

@@ -1,0 +1,101 @@
+{
+ "things": {
+  "en": "coffee|taxi|lunch|groceries|bread and milk|pharmacy|train ticket|internet|petrol|cinema|printer paper|haircut|book|gym|bus pass|pizza|shoes|headphones|utilities|cat food|sushi|medicine|flowers|phone repair|music subscription|beer|ice cream|hosting|donation|parking"
+ },
+ "income": {
+  "en": "salary|advance|refund for a ticket|invoice payment|freelance|cashback|sold my bike"
+ },
+ "got": {
+  "en": [
+   "got {m} {w}",
+   "{w} +{m}",
+   "+{m} {w}",
+   "received {m}, {w}"
+  ]
+ },
+ "spent": {
+  "en": [
+   "{w} {m}",
+   "{m} {w}",
+   "{w} - {m}",
+   "paid {m} for {w}",
+   "{w} for {m}",
+   "bought {w}, {m}",
+   "minus {m} {w}"
+  ]
+ },
+ "days": {
+  "en": {
+   "0": [
+    "today",
+    "just now",
+    "this morning"
+   ],
+   "1": [
+    "yesterday",
+    "last night"
+   ],
+   "2": [
+    "two days ago",
+    "2 days ago"
+   ],
+   "3": [
+    "three days ago",
+    "3 days ago"
+   ],
+   "7": [
+    "a week ago"
+   ]
+  }
+ },
+ "money": {
+  "UAH": [
+   "₴",
+   "uah",
+   "",
+   "",
+   ""
+  ],
+  "EUR": [
+   "€",
+   "eur",
+   "euro"
+  ],
+  "USD": [
+   "$",
+   "usd",
+   "dollars"
+  ],
+  "PLN": [
+   "zł",
+   "pln"
+  ],
+  "USDC": [
+   "usdc",
+   "USDC"
+  ],
+  "SOL": [
+   "sol",
+   "SOL"
+  ]
+ },
+ "words": {
+  "en": {
+   "100": "a hundred",
+   "200": "two hundred",
+   "500": "five hundred",
+   "1000": "a thousand",
+   "1500": "fifteen hundred",
+   "2000": "two thousand"
+  }
+ },
+ "thousand": {
+  "en": "k"
+ },
+ "k": [
+  "k"
+ ],
+ "and": {
+  "en": " and "
+ }
+}
